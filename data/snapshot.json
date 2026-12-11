@@ -300,7 +300,7 @@
       "inventory_net_cost": 303160712.4058442,
       "inventory_profit": 26589995.59415579,
       "inventory_return": 0.0877092397,
-      "net_amount_1": 2023834.0000000002,
+      "net_amount_1": 2023834.000000001,
       "net_amount_5": 245424.5,
       "net_amount_10": 4421679.5,
       "net_amount_20": -10333834.100000001,
@@ -1340,11 +1340,11 @@
       {
         "stock_id": "6738",
         "stock_name": "鼎恒",
-        "buy_amount": 3883834.0000000005,
-        "sell_amount": 1860000.0000000002,
+        "buy_amount": 3883834.000000001,
+        "sell_amount": 1860000.0,
         "buy_vol": 52192.0,
         "sell_vol": 25000.0,
-        "net_amount": 2023834.0000000002,
+        "net_amount": 2023834.000000001,
         "net_vol": 27192.0
       },
       {
